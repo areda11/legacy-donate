@@ -6,12 +6,12 @@
   "observability": { "enabled": true },
 
   // Binding WAJIB bernama "DB" -- worker.js memanggil env.DB.
-  // database_id sengaja tidak diisi: tombol Deploy to Cloudflare akan membuat
-  // database D1 baru di akun customer lalu mengisi ID-nya secara otomatis.
+  // Legacy pakai database sendiri (legacy-donate), terpisah dari Solea (bebeq-donate).
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "bebeq-donate","database_id": "d90012f6-6f9a-4866-965d-a132e97d2595"
+      "database_name": "legacy-donate",
+      "database_id": "0635d901-0f42-49f7-8b87-94bb6095e8ac"
     }
   ],
 
